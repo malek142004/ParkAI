@@ -1,0 +1,9 @@
+chemin;n;moyenne_s;p95_s;max_s;cible_s;respecte
+Véhicule → barrière;2;0.600;0.720;0.720;1.0;oui
+Image → LED place;4;0.695;0.820;0.820;1.0;oui
+Fumée → alarme;2;0.003;0.005;0.005;0.2;oui
+Piéton → éclairage;1;0.000;0.000;0.000;0.2;oui
+Edge → Fog;112;0.060;0.086;0.096;0.1;oui
+Prédiction → feu;1;0.060;0.060;0.060;1.0;oui
+Uno réel : voiture → barrière;3;0.019;0.021;0.021;1.0;oui
+Uno réel : fumée → buzzer;1;0.020;0.020;0.020;0.2;oui

@@ -1,0 +1,6 @@
+pygame>=2.1
+pillow>=9.0
+numpy>=1.22
+pyserial>=3.5        # simulation hybride avec le vrai Arduino Uno (--uno)
+# pour lire les modèles .tflite des notebooks (--cls-model, --fog-model .tflite) :
+# tensorflow          (Windows / Mac Intel ; Python 3.10 ou 3.11 conseillé)
