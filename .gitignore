@@ -1,0 +1,17 @@
+# secrets (mots de passe Wi-Fi, MQTT)
+secrets.h
+.env
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# sorties de la simulation et données lourdes (sur Kaggle)
+simulation/logs/
+simulation/dataset/
+simulation/dataset_benchmark/
+*.zip
+
+# systèmes
+.DS_Store
